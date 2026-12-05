@@ -7,7 +7,7 @@
     "description": "Read and reply to WhatsApp messages from Gaming Mode through a PC bridge."
   },
   "api_version": 1,
-  "version": "1.0.0",
+  "version": "1.1.1",
   "appkey": "decky-whatsapp",
   "description": "Read and reply to WhatsApp messages from Gaming Mode through a PC bridge."
 }
