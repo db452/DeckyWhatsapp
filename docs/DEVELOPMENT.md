@@ -31,6 +31,20 @@ The production plugin build writes to `decky-plugin/dist`; the MOCK build
 writes to `artifacts/decky-whatsapp-mock/` and checks that the production output
 was not changed.
 
+Package the production plugin ZIP for a GitHub release after building it:
+
+```sh
+npm --prefix decky-plugin run build
+python scripts/package-decky-plugin.py --tag v1.2.0 --output-dir releases
+```
+
+Pass the release's `vMAJOR.MINOR.PATCH` tag to `--tag`, including any prerelease
+suffix. The ZIP is named `decky-whatsapp-decky-plugin-<tag>.zip`; its
+`plugin.json` and `package.json` versions are set to the tag without the
+leading `v`. The package contains the five files Decky needs under the
+`decky-whatsapp/` directory, and the source manifests are left unchanged.
+Existing archives are never overwritten.
+
 Package PC companion archives with Python 3 from the repository root:
 
 ```sh
